@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Collection CRUD</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Student Table</h1>
+
+    <div class="form-box">
+      <input type="text" id="stu-name" placeholder="Student's name" />
+      <input type="text" id="a-ge" placeholder="Age" />
+      <input type="text" id="s-ex" placeholder="Gender" />
+      <button type="button" id="save-btn" onclick="handleSave()">Add Student</button>
+      <button type="button" id="cancel-btn" onclick="resetForm()" style="display: none;">Cancel</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Gender</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
